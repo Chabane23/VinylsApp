@@ -2,7 +2,7 @@
 //  VinylListView.swift
 //  VinylsApp
 //
-//  Created on 28/07/2025
+//  Created by Chabane 28/07/2025
 //
 
 import SwiftUI
